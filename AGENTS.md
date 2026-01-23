@@ -12,7 +12,7 @@
 - `npm run build` type-checks (`tsc --noEmit`) and emits a production bundle in `dist/`.
 - `npm run preview` serves the built bundle locally to verify deployment artifacts.
 - `npm run test` runs the Vitest suite in a jsdom environment; append flags like `--runInBand` if diagnostics need isolation.
-- `npm run lint` performs type-driven linting via the TypeScript compiler.
+- `npm run lint` runs Biome for formatting/linting; `npm run typecheck` performs type-driven checks via the TypeScript compiler.
 
 ## Coding Style & Naming Conventions
 - Use TypeScript functional components; name React components and files in PascalCase (e.g., `CostSummary.tsx`) and utilities in camelCase (`formatCurrency.ts`).

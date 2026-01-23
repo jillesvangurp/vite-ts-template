@@ -14,6 +14,7 @@ Minimal Vite + React 19 starter wired with Tailwind CSS 4, DaisyUI themes, and V
 ```bash
 git clone <repo-url>
 cd vite-ts-template
+nvm use
 npm install
 npm run dev
 ```
@@ -25,7 +26,10 @@ Visit the dev server at `http://localhost:5173`.
 - `npm run build` – type-check then emit a production bundle to `dist/`.
 - `npm run preview` – serve the production build for smoke testing.
 - `npm run test` – execute Vitest unit tests in a jsdom environment.
-- `npm run lint` – run TypeScript in `--noEmit` mode for static analysis.
+- `npm run lint` – run Biome for linting and formatting checks.
+- `npm run lint:fix` – apply Biome fixes.
+- `npm run format` – format the codebase with Biome.
+- `npm run typecheck` – run TypeScript in `--noEmit` mode for static analysis.
 
 ## Project Structure
 - `src/main.tsx` – entry point that mounts the React app.
@@ -40,6 +44,8 @@ Run through these before kicking off a new project:
 - [ ] Update the project name, description, and author fields in `package.json`.
 - [ ] Choose a license and add `LICENSE` if required by your organization.
 - [ ] Reset or remove `README.md` sections that no longer fit your app.
+- [ ] Update `.nvmrc` and `engines.node` if you need a different Node baseline.
+- [ ] Decide whether to keep Biome defaults or customize `biome.json`.
 - [ ] Adjust DaisyUI theme names, colors, or add additional themes in `src/index.css`.
 - [ ] Replace the placeholder UI in `src/App.tsx` with your first feature.
 - [ ] Add environment variables and document them in `.env.example` if needed.

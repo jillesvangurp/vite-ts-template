@@ -42,8 +42,8 @@ function App() {
           <div>
             <h1 className="text-3xl font-bold">Vite + React + DaisyUI Template</h1>
             <p className="mt-2 text-base-content/70">
-              Use this starter as a clean slate for your next project. Theme switching, Tailwind, and DaisyUI are all ready
-              to go.
+              Use this starter as a clean slate for your next project. Theme switching, Tailwind,
+              and DaisyUI are all ready to go.
             </p>
           </div>
           <div className="flex justify-center lg:justify-end">
@@ -93,12 +93,15 @@ function App() {
           <div className="card-body space-y-4">
             <h2 className="card-title">Hello, world 👋</h2>
             <p className="leading-relaxed text-base-content/80">
-              This project ships with sensible defaults so you can zero in on application code. Update the copy, wire up
-              your data fetching, and start building without wading through boilerplate.
+              This project ships with sensible defaults so you can zero in on application code.
+              Update the copy, wire up your data fetching, and start building without wading through
+              boilerplate.
             </p>
             <div className="grid gap-4 md:grid-cols-2">
               <div className="rounded-box bg-base-200 p-4">
-                <h3 className="text-sm font-semibold uppercase tracking-wide text-base-content/70">What&apos;s Included</h3>
+                <h3 className="text-sm font-semibold uppercase tracking-wide text-base-content/70">
+                  What&apos;s Included
+                </h3>
                 <ul className="mt-2 space-y-1 text-sm">
                   <li>⚡️ Vite + React 19 + TypeScript</li>
                   <li>🎨 Tailwind CSS 4 with DaisyUI</li>
@@ -107,10 +110,12 @@ function App() {
                 </ul>
               </div>
               <div className="rounded-box bg-base-200 p-4">
-                <h3 className="text-sm font-semibold uppercase tracking-wide text-base-content/70">Next Steps</h3>
+                <h3 className="text-sm font-semibold uppercase tracking-wide text-base-content/70">
+                  Next Steps
+                </h3>
                 <p className="mt-2 text-sm text-base-content/80">
-                  Replace this content with your features, connect APIs, and expand the component tree. The template stays
-                  lightweight so you remain in full control.
+                  Replace this content with your features, connect APIs, and expand the component
+                  tree. The template stays lightweight so you remain in full control.
                 </p>
               </div>
             </div>

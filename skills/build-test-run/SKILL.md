@@ -16,6 +16,7 @@
 2) If the user requested a specific task, run only that command.
 3) Otherwise, default to this order for validation:
    - `npm run lint`
+   - `npm run typecheck`
    - `npm run test`
    - `npm run build`
 4) For interactive usage:

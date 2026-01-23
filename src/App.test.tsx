@@ -1,5 +1,5 @@
-import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { fireEvent, render, screen, waitFor } from "@testing-library/react";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import App from "./App";
 
 const mockMatchMedia = () => ({
@@ -10,7 +10,7 @@ const mockMatchMedia = () => ({
   removeEventListener: vi.fn(),
   addListener: vi.fn(),
   removeListener: vi.fn(),
-  dispatchEvent: vi.fn()
+  dispatchEvent: vi.fn(),
 });
 
 const originalMatchMedia = "matchMedia" in window ? window.matchMedia : undefined;
@@ -22,7 +22,7 @@ describe("App", () => {
     Object.defineProperty(window, "matchMedia", {
       writable: true,
       configurable: true,
-      value: vi.fn().mockImplementation(mockMatchMedia as unknown as typeof window.matchMedia)
+      value: vi.fn().mockImplementation(mockMatchMedia as unknown as typeof window.matchMedia),
     });
   });
 
@@ -49,7 +49,9 @@ describe("App", () => {
 
     fireEvent.click(toggle);
 
-    await waitFor(() => expect(document.documentElement.getAttribute("data-theme")).toBe("qr-dark"));
+    await waitFor(() =>
+      expect(document.documentElement.getAttribute("data-theme")).toBe("qr-dark"),
+    );
     expect(window.localStorage.getItem("vite-ts-template-theme")).toBe("qr-dark");
   });
 });
