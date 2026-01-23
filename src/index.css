@@ -6,6 +6,7 @@
 /* enable themes */
 @plugin "daisyui" {
     themes: qr-light --default, qr-dark --prefersdark;
+    exclude: properties;
 }
 
 /* --- LIGHT (black on white) --- */
