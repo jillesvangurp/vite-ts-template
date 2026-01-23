@@ -33,3 +33,7 @@
 ## Environment Notes
 - Tailwind 4 no longer uses a JS config; declare content sources, plugins, and DaisyUI customizations via the directives in `src/index.css`.
 - When adding path aliases or environment variables, update both `tsconfig.json` and `vite.config.ts` to keep runtime and tests aligned.
+
+## Agent Skills
+- Agentic tools should look for reusable workflows in `skills/<skill-name>/SKILL.md`.
+- Use `skills/_template/SKILL.md` as the starting point for new skills and keep them short, task-focused, and validation-aware.

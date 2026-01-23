@@ -13,7 +13,7 @@ const mockMatchMedia = () => ({
   dispatchEvent: vi.fn()
 });
 
-const originalMatchMedia = window.matchMedia;
+const originalMatchMedia = "matchMedia" in window ? window.matchMedia : undefined;
 
 describe("App", () => {
   beforeEach(() => {
@@ -31,8 +31,7 @@ describe("App", () => {
     if (originalMatchMedia) {
       window.matchMedia = originalMatchMedia;
     } else {
-      // eslint-disable-next-line @typescript-eslint/no-dynamic-delete -- test cleanup only
-      delete (window as typeof window & { matchMedia?: typeof originalMatchMedia }).matchMedia;
+      delete (window as { matchMedia?: (query: string) => MediaQueryList }).matchMedia;
     }
   });
 
