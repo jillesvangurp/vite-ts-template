@@ -31,7 +31,7 @@ describe("App", () => {
     if (originalMatchMedia) {
       window.matchMedia = originalMatchMedia;
     } else {
-      delete (window as { matchMedia?: (query: string) => MediaQueryList }).matchMedia;
+      Reflect.deleteProperty(window, "matchMedia");
     }
   });
 
