@@ -7,6 +7,7 @@ dist/
 # Environment variables
 .env
 .env.*
+!.env.example
 
 # Logs & caches
 *.log
@@ -15,6 +16,7 @@ yarn-error.log*
 pnpm-debug.log*
 .eslintcache
 .parcel-cache/
+*.tsbuildinfo
 
 # Testing coverage
 coverage/

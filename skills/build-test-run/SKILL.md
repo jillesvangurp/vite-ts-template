@@ -9,7 +9,7 @@
 
 ## Inputs
 - Optional: which commands to run (dev/build/preview/test/lint).
-- Optional: extra flags for test runs (e.g., `--runInBand`).
+- Optional: extra Vitest flags for test runs.
 
 ## Workflow
 1) Read `AGENTS.md` to confirm the official commands.
@@ -17,10 +17,11 @@
 3) Otherwise, default to this order for validation:
    - `npm run lint`
    - `npm run typecheck`
-   - `npm run test`
+   - `npm run test:run`
    - `npm run build`
 4) For interactive usage:
    - Dev server: `npm run dev` (note it runs at `http://localhost:5173`).
+   - Test watcher: `npm run test`.
    - Preview: `npm run preview` after a successful build.
 5) Report results succinctly and include the exact command(s) used.
 

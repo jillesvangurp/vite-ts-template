@@ -20,7 +20,7 @@
 4) After updating, run validation in this order unless instructed otherwise:
    - `npm run lint`
    - `npm run typecheck`
-   - `npm run test`
+   - `npm run test:run`
    - `npm run build`
 5) Summarize updated packages and note any breaking changes or required follow-ups.
 
